@@ -1,0 +1,13 @@
+# How much does an interrupted gate sequence cost?
+
+**One missing clock mode can make exact correction dramatically more expensive while barely changing the attainable fidelity.** A control stops after applying a random prefix of phase flips. The receiver gets the data and a quantum clock state with d consecutive Fourier modes.
+
+- Start with [the main result](README.md) for scale and interpretation.
+- Use [the experiment and theorem](science/README.md) for precise assumptions.
+- [Why a common flag gives a packing bound and nonzero overlaps impose exact constraints](science/packing.md)
+- [Constructing the check matrix and clock measurement](science/interleaving.md)
+- [Learning guide](learning/README.md) and [milestones](learning/milestones.md) connect the worked example to the proof.
+- [Sources](references/README.md) compare models and identify imported results.
+- [Verification](verification/README.md) lists deterministic checks. Use [the code](verification/check.py) to rerun them.
+
+This result concerns a uniform classical interruption in an ordered Z sequence and an engineered pure timing flag. The timing channel is part of the input model. The intermediate non-dyadic fidelity region remains open.
